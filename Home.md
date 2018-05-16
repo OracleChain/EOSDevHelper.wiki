@@ -8,4 +8,4 @@ Just using this command to install:
 
 
 ### Dawn-4.0
-`Get Transactions`, `Get Servants` are not supported well due to [EOS issue](https://github.com/EOSIO/eos/issues/2876).
+`Get Transactions`, `Get Servants` are not supported wellly due to [EOS issue](https://github.com/EOSIO/eos/issues/2876).
